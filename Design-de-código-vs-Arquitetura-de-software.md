@@ -12,4 +12,4 @@
 ### Design:
 - Visão de mais baixo nível. 
 - Como escrever cada classe. Quais padrões aplicar, como ela foi construida, como ela interage com outra.
-- Estudos: orientaçao a Objetos, Solid, DDD, Padrões de Código.
+- Estudos: Orientaçao a Objetos, Solid, DDD, Padrões de Código.
