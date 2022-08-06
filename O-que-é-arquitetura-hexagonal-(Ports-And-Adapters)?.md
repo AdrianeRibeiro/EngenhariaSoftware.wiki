@@ -7,8 +7,11 @@
 
 ```
 Tipos de adapters: 
-1. primário: recebem o dado e enviam para a regra de negócio. Exemplo: requisição http
-2. secundário: pegam os dados da regra de negócio e enviam para fora da aplicação. Exemplo: nanco de dados, mensageria.
+1. primário: recebem o dado e enviam para a regra de negócio. 
+Exemplo: requisição http
+
+2. secundário: pegam os dados da regra de negócio e enviam para fora da aplicação. 
+Exemplo: nanco de dados, mensageria.
 ```
 
 ```
