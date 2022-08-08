@@ -1,6 +1,7 @@
 ```
 Código escrito precisa refletir a realidade do negócio.
 Não é padrão arquitetural. Está mais para desenvolvimento.
+Pega esse conceito e aplica/traduz dentro de um padrão arquitetural.
 ```
 
 ### Padrões estratégicos:
