@@ -1,0 +1,3 @@
+- Interfaces de programação de aplicações
+- Usado para acessar um tipo de serviço. Ele pode ser web ou estar dentro da linguagem de programação. Exemplo: datas 
+- Padrões de API Web: RPC, Soap, Rest
