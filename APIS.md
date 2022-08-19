@@ -1,8 +1,11 @@
+### O que é?
+
 - Interfaces de programação de aplicações
 - Usado para acessar um tipo de serviço. Ele pode ser web ou estar dentro da linguagem de programação. Exemplo: datas 
 - Padrões de API Web: RPC, Soap, Rest
 
 ### Boas práticas com rest
+
 > Use pronomes e não verbos. A ação está no método htpp
 > Não misture plural e singular. Preferência pelo plural
 
