@@ -1,0 +1,19 @@
+- Representational State Transfer - Princípios de aplicações distribuídas
+
+### Princípios: 
+- Comunicação ocorra entre clientes (requer recurso) e servidores (possui recurso)
+- Stateless (sem estado): o servidor não deve guardar dados de conexões ativas de clientes
+```
+Exemplo: login em um site. 
+O cliente faz a requisição para o servidor. 
+O servidor armazena a sessão e coloca um cookie no cliente.
+Isso fere o Rest.
+
+Alternativa é usar o JWT. Isso também auxilia na lentidão.
+```
+- Interface uniforme:
+```
+Linguagem comum entre clientes e servidores
+Manipulação de recurso através de representações. Exemplo: utilizar body JSON, XML
+Semântica dos verbos HTTP: GET, POST, PUT, DELETE. Isso existe dos dois lados: cliente e vendedor
+```
