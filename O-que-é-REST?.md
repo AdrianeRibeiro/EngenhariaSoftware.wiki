@@ -1,7 +1,10 @@
-- Representational State Transfer - Princípios de aplicações distribuídas
+### Representational State Transfer 
+- É um modelo de arquitetura.
+- Princípios de aplicações distribuídas.
+- O Rest fornece acesso aos recursos para que o cliente REST acesse e renderize os recursos no lado do cliente. URI e IDS ajudam a identificar cada recurso.
 
 ### Princípios: 
-- Comunicação ocorra entre clientes (requer recurso) e servidores (possui recurso)
+- Comunicação ocorra entre clientes (requer recurso) e servidores (possui recurso). A comunicação entre cliente e servidor ocorre através da troca de mensagens usando um padrão de solicitação (cliente) - resposta (servidor)
 - Stateless (sem estado): o servidor não deve guardar dados de conexões ativas de clientes
 ```
 Exemplo: login em um site. 
