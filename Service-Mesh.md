@@ -1,0 +1,3 @@
+- "Malha de Serviços". É uma camada dedicada de infraestrutura dos microsserviços. Permite tirar responsabilidades do código.
+- Permite adicionar observabilidade, gerenciamento de tráfego e segurança sem precisar adicionar via código.
+- Útil para quando a arquitetura de microsserviços começa a crescer e a aplicação começa a receber muita requisição.
