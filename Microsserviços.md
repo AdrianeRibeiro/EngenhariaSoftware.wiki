@@ -20,3 +20,10 @@
 
 - Começa com monolíto e caso seja necessário vai quebrando em microsserviços
 
+
+### Tipos de microsserviços
+
+- Data service: tipo de serviço que fornece acesso a um banco de  dados.
+- Business service: aglomerado de data service. Expõe acesso a dados e possui regras.
+- Translation service: serviço de tradução. Permite a entrada de dados e envia essa requisição para um sistema externo. Se api mudar, altera num lugar só.
+- Edge service: permite especificidade para um cliente. Exemplo: no mobile, por exemplo, retorna só um vídeo, não retorna fórum, perguntas para poupar banda.
